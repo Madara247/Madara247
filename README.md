@@ -1,10 +1,21 @@
-- 👋 Hi, I’m @Madara247, I'm from Italy, Sicily
-- 👀 I’m interested in Physics, math, coding and electronics
-- 🌱 I’m currently learning Coding in Sql, java, C
-- 💞️ I’m looking to collaborate on some IT company
-- 📫 How to reach me marcogreco04@gmail.com
-- 😄 Pronouns: he/him
-- ⚡ Fun fact: :)))))
+# Ciao, sono Marco 👋
+
+Sono uno studente di Ingegneria Informatica (3° anno) interessato a ruoli **junior backend / software**.  
+Mi occupo di sviluppo full-stack con focus backend, design di REST API e progetti in Laravel/PHP.
+
+## Tecnologie
+Laravel • PHP • MySQL • REST API • JavaScript • Git • C • Java
+
+## Progetti in evidenza
+- **Cardteca** — applicazione full-stack per creare e salvare squadre (6 Pokémon). Repo: `github.com/tuo-username/cardteca`  
+- **algorithms-exercises** — esercizi e soluzioni in C/Java (università).
+
+## Contatti
+- LinkedIn: www.linkedin.com/in/marco-greco-8b381429b 
+- Email: marcogreco04@gmail.com
+
+> Sto cercando posizioni junior in ambito backend/software. Se vuoi collaborare o hai consigli, scrivimi!
+
 
 <!---
 Madara247/Madara247 is a ✨ special ✨ repository because its `README.md` (this file) appears on your GitHub profile.
