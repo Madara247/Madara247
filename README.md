@@ -7,7 +7,7 @@ Mi occupo di sviluppo full-stack con focus backend, design di REST API e progett
 Laravel • PHP • MySQL • REST API • JavaScript • Git • C • Java
 
 ## Progetti in evidenza
-- **Cardteca** — applicazione full-stack per creare e salvare squadre (6 Pokémon). Repo: `github.com/tuo-username/cardteca`  
+- **[Cardteca](https://github.com/Madara247/Cardteca)**: applicazione web in Laravel e MySQL per creare e salvare squadre Pokémon.  
 - **algorithms-exercises** — esercizi e soluzioni in C/Java (università).
 
 ## Contatti
